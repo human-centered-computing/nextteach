@@ -2,6 +2,7 @@
 
 NextTeach, Next Education için görsel ve sesli mikro ders denemesidir. Bu statik prototip; şekil üzerinde ok, çember ve kalem, geri alma, slayt ilerleme, anlatıcı notu ve bağımsız uygulama sorusu içerir. Sesli anlatımı öğretici yapar; uygulama ses kaydetmez, ağdan dosya yüklemez ve model eğitmez.
 
+- Dersler: `deep-learning/`. Her dersin kapağında özgün makale bağlantısı bulunur; tüm bağlantılar `sources.html` dosyasında da listelenir.
 - Yerelde: `index.html` dosyasını tarayıcıda açın.
 - GitHub Pages: `main` dalını ve kök dizini kaynak olarak seçin.
 - Ders akışı: tek görsel → tek fikir → kısa örnek → öğrenciye yeni uygulama → geri bildirimle bir sonraki dersi uyarlama.
