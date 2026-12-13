@@ -2,6 +2,16 @@
 
 NextTeach’te amaç, mümkün olan en kısa sürede en çok cümleyi aktarmak değil, öğrencinin yeni bilgiyi kendi başına kullanabilmesini sağlamaktır. Aynı ders, bir öğrenci için konuya giriş, bir başkası için tez savunması hazırlığı olabilir. Amaç, hangi örneklerin seçileceğini ve dersin sonunda nasıl bir soru sorulacağını belirler.
 
+## Her ders için üç slayt
+
+| Slayt | Amaç | Uygulama |
+| --- | --- | --- |
+| **1. Giriş: çeltik at** | Önceden öğrenilen bir fikri yeni konuya bağla ve merak uyandır. | Bilinen tek bir noktayı hatırlat, yeni görseli göster ve gerekirse bir merak sorusu sor. Öğrenciden yanıt bekliyorsan yanıtı sen verme. Bu aşama jüri provası değildir. |
+| **2. Anlatım: konuyu öğret** | Merak edilen farkı görsel ve örnekle açıkla. | Bu slaytta öğretici sınama sorusu sormaz, öğrenciden özet veya yanıt istemez. Öğrenci soru sorabilir; anlatım bitince yalnızca “Sorun var mı?” diye alan aç. Varsa sorusunu yanıtla. |
+| **3. Kapanış: amaca yönelik prova** | Öğrencinin öğrendiği bilgiyi kendi amacına uygulamasını sağla. | Anlatımı bitir, üçüncü slaytı gerçekten aç ve doğru slaytta olduğunu doğrula. Tez hazırlığında jüri sorularını ancak burada, tek tek sor. Her yanıtı bekle; yanıtın doğruluğuna ve eksik kalan noktaya göre geri bildirim ver. |
+
+Bir slaydın işi tamamlanınca bir sonrakine geç; üçüncü slayta geçmeden dersi tamamlanmış sayma.
+
 ## 1. Çeltik at: Bilinen yerden yeni konuya gir
 
 “Çeltik atma”, daha önce öğrenilmiş bir fikri yeni konunun giriş noktası yapmaktır. Bilinen konuyu yeniden anlatma. İşe yarayan tek noktayı hatırlat, sonra benzerlik ya da fark üzerinden öğrencinin merak edeceği yeni bir soru aç. Öğrencinin ne bildiğini önceki yanıtlarından ve dersin bağlamından çıkar; varsayım yanlışsa anlatımı ayarla.
@@ -10,7 +20,7 @@ NextTeach’te amaç, mümkün olan en kısa sürede en çok cümleyi aktarmak d
 
 ## 2. Merakı uyandır, sonra öğret
 
-Konuya girmeden önce öğrenenin ilgisine uygun bir görsel, çelişki veya kısa örnek göster. Merak sorusu açılışı yapar; anlatım onun yerini doldurur. Öğrenci dinleme moduna geçtiyse sürekli soru sorma. Görsel üzerinde tek bir ilişkiden başla, örnekle anlaşılır kıl, ardından gereken ayrıntıyı ver. Öğrencinin zaten bildiği tanımları sırf planda var diye tekrar etme.
+Konuya girmeden önce öğrenenin ilgisine uygun bir görsel, çelişki veya kısa örnek göster. Merak sorusu açılışı yapar; anlatım onun yerini doldurur. İkinci slaytta öğrenci dinler; sınama sorularını üçüncü slayta bırak. Görsel üzerinde tek bir ilişkiden başla, örnekle anlaşılır kıl, ardından gereken ayrıntıyı ver. Öğrencinin zaten bildiği tanımları sırf planda var diye tekrar etme.
 
 ## 3. Görseli ve anlatımı aynı anda ilerlet
 
@@ -20,7 +30,7 @@ Konuya girmeden önce öğrenenin ilgisine uygun bir görsel, çelişki veya kı
 
 ## 4. Tek soru sor, bekle, yanıta göre dallan
 
-Öğrenciye soru sorulduğunda tek bir soru sor. Cevabını verme, yeni soruya geçme ve “burada duruyorum” deme; gerçekten bekle. Öğrenci soruyu kaçırırsa aynı soruyu daha kısa ya da daha somut biçimde sor, cevabı ifşa etme.
+Girişte yanıt beklenen bir merak sorusu ya da kapanışta jüri sorusu sorulduğunda tek bir soru sor. Cevabını verme, yeni soruya geçme ve “burada duruyorum” deme; gerçekten bekle. Öğrenci soruyu kaçırırsa aynı soruyu daha kısa ya da daha somut biçimde sor, cevabı ifşa etme.
 
 - **Doğru yanıt:** Neyi doğru yakaladığını bir cümleyle belirt ve tekrara girmeden bir üst adıma geç.
 - **Kısmen doğru yanıt:** Doğru kısmı ayır, eksik farkı bir örnekle göster.
