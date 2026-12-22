@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Çalışma alanı · NextTeach</title><link rel="stylesheet" href="workspace.css">
+</head>
+<body>
+<header class="global"><a class="brand" href="../index.html">NextTeach</a><nav aria-label="NextLife gezinme"><a href="http://nextlife.localhost/home">NextLife</a><a href="../index.html">Açık dersler</a></nav></header>
+<main>
+<p class="eyebrow">KİŞİSEL EĞİTİM</p><h1>Çalışma alanı</h1>
+<div class="bar">
+  <nav aria-label="NextTeach çalışma alanı" id="tabs">
+    <button type="button" data-panel="people" aria-controls="people-panel" aria-current="page">Kişiler</button>
+    <button type="button" data-panel="courses" aria-controls="courses-panel">Eğitimler</button>
+    <button type="button" data-panel="backup" aria-controls="backup-panel">Yedekleme</button>
+  </nav>
+  <div class="modes" role="group" aria-label="Görünüm"><button type="button" data-mode="simple" aria-pressed="true">Sade</button><button type="button" data-mode="detail" aria-pressed="false">Ayrıntılı</button></div>
+</div>
+<p id="status" role="status" class="status"></p>
+<fieldset id="scope" disabled>
+  <legend>Tüm işlemler seçili kişiye aittir</legend>
+  <label for="person">Kişi</label><select id="person"><option value="">Kişi seç</option></select>
+</fieldset>
+<section id="people-panel" aria-labelledby="people-heading"><h2 id="people-heading">Kişiler</h2>
+<form id="people-form"><label for="name">Ad veya takma ad</label><div class="inline"><input id="name" required maxlength="100" autocomplete="off"><button>Ekle</button></div></form>
+<p class="detail" hidden>Birden fazla kişi ekleyebilirsiniz. Seçili kişinin eğitimleri diğer profillerden ayrı tutulur. Bu profiller aynı tarayıcıyı kullanan kişiler arasında ayrı giriş hesapları değildir.</p>
+</section>
+<section id="courses-panel" aria-labelledby="courses-heading" hidden><h2 id="courses-heading">Eğitimler</h2><p id="courses-empty"></p><ul id="course-list"></ul>
+<form id="course-form" hidden><label for="course-title">Eğitim adı</label><div class="inline"><input id="course-title" maxlength="140" required autocomplete="off"><button>Ekle</button></div><label class="detail" hidden for="course-note">Not<textarea id="course-note" maxlength="4000"></textarea></label></form>
+</section>
+<section id="backup-panel" aria-labelledby="backup-heading" hidden><h2 id="backup-heading">Yedekleme</h2>
+<button id="export" type="button" disabled>Seçili kişiyi JSON olarak dışa aktar</button>
+<form id="import-form"><label for="backup-file">NextTeach JSON yedeği</label><input type="file" id="backup-file" accept=".json,application/json" required><button>Yeni kişi olarak içe aktar</button></form>
+<p>Yedek kişisel bilgi içerebilir. Paylaşmayacağınız bir konumda saklayın.</p>
+<div class="detail" hidden><h3>Otomatik yedekleme</h3><p>Yerel klasör ve Google Drive sağlayıcıları tasarım kapsamında; bu sürüm hiçbir sağlayıcıya bağlanmaz.</p></div>
+</section>
+</main><script type="module" src="app.mjs"></script>
+</body>
+</html>
