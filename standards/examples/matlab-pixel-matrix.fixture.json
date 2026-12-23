@@ -1,0 +1,63 @@
+{
+  "schemaVersion": "1.0.0",
+  "moduleId": "matlab-image-processing",
+  "version": "0.1.0",
+  "defaultLocale": "en",
+  "revision": {
+    "repository": "https://example.invalid/nextteach",
+    "commit": "0000000000000000000000000000000000000000"
+  },
+  "lessons": [
+    {
+      "id": "matris",
+      "prerequisites": [],
+      "locales": {
+        "en": {
+          "title": "An image is a matrix",
+          "summary": "Illustrative catalog metadata for a synthetic grayscale matrix lab.",
+          "outcomes": [
+            "Predict which cell changes when a grayscale pixel value is edited."
+          ],
+          "entry": "./index.html#matris"
+        },
+        "tr": {
+          "title": "Görüntü bir matristir",
+          "summary": "Sentetik gri ton matrisi dersi için örnek katalog üst verisi.",
+          "outcomes": [
+            "Bir gri piksel değeri değiştirildiğinde matrisin hangi hücresinin değişeceğini kestirir."
+          ],
+          "entry": "./index.html#matris"
+        }
+      },
+      "credits": [
+        {
+          "name": "Example Course Author",
+          "role": "author"
+        }
+      ],
+      "license": "CC-BY-4.0",
+      "sources": [],
+      "assets": [],
+      "accessibility": {
+        "textAlternative": "Expose the synthetic grid values and selected coordinate as text.",
+        "keyboard": "Allow coordinate and value selection by labeled keyboard-operable controls.",
+        "nonVisualEquivalent": "Use the grid table to answer the same exercise without the preview."
+      },
+      "exercise": {
+        "kind": "interactive",
+        "instructions": "Increase one known pixel and identify its matrix coordinate.",
+        "evaluation": "Check that the intended coordinate and target grayscale value are reported.",
+        "acceptanceCriteria": [
+          "Identifies row and column.",
+          "Reports the intended grayscale value."
+        ]
+      },
+      "review": {
+        "status": "draft",
+        "checks": [
+          "Illustrative fixture only; verify actual controls before advancing to reviewed."
+        ]
+      }
+    }
+  ]
+}
